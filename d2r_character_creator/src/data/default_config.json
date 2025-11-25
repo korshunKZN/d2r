@@ -1,0 +1,13 @@
+{
+    "hotkey": "F3",
+    "name_prefix": "D2R_",
+    "name_list": ["Hero", "Warrior", "Mage"],
+    "character_class": "Amazon",
+    "is_hardcore": false,
+    "is_classic": false,
+    "is_online": true,
+    "test_mode": false,
+    "character_creation_screen_delay": 3.0,
+    "ui_coordinates": {},
+    "screenshot_paths": {}
+}
